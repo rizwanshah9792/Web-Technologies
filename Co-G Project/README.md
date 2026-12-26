@@ -47,7 +47,9 @@ yarn dev
 pnpm dev
 ```
 
-4. Open your browser and visit `http://localhost:5173`
+4. Open your browser and visit `http://localhost:8080`
+
+The development server listens only on localhost by default. Keep it local on untrusted networks.
 
 ## Project Structure
 
